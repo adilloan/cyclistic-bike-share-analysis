@@ -10,6 +10,9 @@ The objective is to identify usage patterns and provide data-driven recommendati
 Explore the interactive dashboard here:
 
 [View Cyclistic Bike-Share Analysis Dashboard](https://public.tableau.com/app/profile/adil.loan/viz/CyclisticBike-ShareAnalysis_17968353380250/CyclisticOverview)
+### Dashboard Preview
+
+![Cyclistic Dashboard](cyclistic_dashboard.png)
 
 **Analysis Period:** October 2025 – September 2026
 
@@ -53,4 +56,4 @@ The analysis reveals meaningful differences between casual riders and annual mem
 Campaign effectiveness should be evaluated through actual membership conversion rates.
 
 ## Project Status
-SQL analysis and Python visualizations completed. GitHub documentation in progress; Tableau Public dashboard planned.
+Completed – SQL Analysis, Python Analysis, Tableau Dashboard, and GitHub Documentation.
