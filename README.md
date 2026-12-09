@@ -5,6 +5,12 @@ This project analyzes Cyclistic bike-share data to understand differences in rid
 
 The objective is to identify usage patterns and provide data-driven recommendations that could help Cyclistic convert more casual riders into annual members.
 
+## Tableau Public Dashboard
+
+Explore the interactive dashboard here:
+
+[View Cyclistic Bike-Share Analysis Dashboard](https://public.tableau.com/app/profile/adil.loan/viz/CyclisticBike-ShareAnalysis_17968353380250/CyclisticOverview)
+
 **Analysis Period:** October 2025 – September 2026
 
 ## Business Task
