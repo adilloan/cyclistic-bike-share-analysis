@@ -1,59 +1,92 @@
 # Cyclistic Bike-Share Analysis
 
 ## Project Overview
-This project analyzes Cyclistic bike-share data to understand differences in riding behaviour between casual riders and annual members.
 
-The objective is to identify usage patterns and provide data-driven recommendations that could help Cyclistic convert more casual riders into annual members.
+This project analyzes Cyclistic bike-share trips to understand how **casual riders** and **annual members** use the service differently. The business objective is to identify behavioural patterns that can inform experiments to convert more casual riders into annual members.
 
-## Tableau Public Dashboard
+**Analysis period:** October 2025 – September 2026  
+**Records analyzed:** 6,166,346
 
-Explore the interactive dashboard here:
+## Interactive Dashboard
 
-[View Cyclistic Bike-Share Analysis Dashboard](https://public.tableau.com/app/profile/adil.loan/viz/CyclisticBike-ShareAnalysis_17968353380250/CyclisticOverview)
-### Dashboard Preview
+[**View the Cyclistic Tableau Public Dashboard**](https://public.tableau.com/app/profile/adil.loan/viz/CyclisticBike-ShareAnalysis_17968353380250/CyclisticOverview)
 
 ![Cyclistic Dashboard](cyclistic_dashboard.png)
 
-**Analysis Period:** October 2025 – September 2026
-
 ## Business Task
-How can Cyclistic convert more casual riders into annual members?
 
-The analysis explores differences in ride duration, weekly usage, seasonal trends, and bike preferences.
+How can Cyclistic use differences in casual and member riding behaviour to design marketing strategies that encourage casual riders to become annual members?
+
+The analysis focuses on:
+- Ride volume and rider-category distribution
+- Average ride duration
+- Monthly and seasonal usage
+- Weekday versus weekend behaviour
+- Bike-type preferences
 
 ## Tools & Technologies
-- SQL
-- Google BigQuery
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Jupyter Notebook
 
-## Dataset
-- Total records analyzed: 6,166,346
-- Period: October 2025 – September 2026
-- Rider categories: Casual and Member
-- Data includes ride timestamps, bike types, station information, and geographic coordinates.
+| Tool | Purpose |
+|---|---|
+| Google BigQuery / SQL | Data cleaning, filtering, aggregation, and analysis |
+| Python | Additional analysis and visualisation |
+| Pandas | Chunk-based processing of the large CSV |
+| NumPy | Date and numerical operations |
+| Matplotlib | Charts |
+| Jupyter Notebook | Reproducible analysis and documentation |
+| Tableau Public | Interactive dashboard |
+| GitHub | Version control and project publication |
+
+## Dataset & Methodology
+
+The analysis uses a cleaned and combined trip dataset covering October 2025 through September 2026.
+
+- **Total records:** 6,166,346
+- **Rider categories:** Casual and Member
+- **Fields:** Trip identifiers, bike type, start/end timestamps, station details, geographic coordinates, and rider category.
+- The original data cleaning and filtering were performed in Google BigQuery before exporting the cleaned CSV for Python analysis.
+- The Python notebook uses chunked CSV processing to avoid loading the entire dataset into memory.
+
+### Running the notebook
+
+Open `Cyclistic_Analysis.ipynb` in Jupyter Notebook or Kaggle.
+
+The notebook expects the cleaned CSV named:
+
+`cyclistic_cleaned_2025_2026.csv`
+
+Place the CSV in the notebook's working directory, in your Downloads folder, or in a Kaggle input dataset. The notebook searches these locations automatically. If it is stored elsewhere, set `DATA_FILE` in the data-loading cell to its full path.
+
+The raw cleaned CSV is not included in this repository because of its large file size. You must have access to the CSV to run the full analysis from beginning to end.
 
 ## Key Findings
-1. Casual riders account for 35.43% of total rides.
-2. Casual rides average 17.56 minutes, compared with 11.92 minutes for members.
-3. Casual riders show stronger weekend usage patterns.
-4. Casual riding activity peaks in July, while member activity peaks in August.
-5. Electric bikes account for 75.08% of casual rides.
+
+1. Casual riders account for **35.43%** of total rides.
+2. Member riders account for **64.57%** of total rides.
+3. Casual rides average **17.56 minutes**, compared with **11.92 minutes** for members.
+4. Casual riders show stronger weekend usage patterns.
+5. Casual riding activity peaks in July, while member activity peaks in August.
+6. Electric bikes account for **75.08%** of casual rides.
 
 ## Business Recommendations
-- Target casual riders with weekend-focused membership campaigns.
-- Introduce membership promotions before the spring and summer seasons.
-- Highlight the value of annual membership to frequent casual riders.
-- Promote electric bike availability in membership campaigns.
-- Focus marketing on casual riders with recurring usage patterns.
 
-## Conclusion
-The analysis reveals meaningful differences between casual riders and annual members. Cyclistic can use these behavioural patterns to develop targeted marketing strategies and test approaches for increasing annual memberships.
+1. **Test weekend-focused campaigns:** Reach casual riders when weekend usage is relatively strong.
+2. **Use seasonal timing:** Test membership promotions ahead of periods when casual riding activity increases.
+3. **Communicate membership value:** Explain how annual membership may benefit people who ride frequently.
+4. **Tailor bike-related messaging:** Use observed bike-type preferences to make campaign messaging more relevant.
+5. **Measure actual conversion:** Track sign-ups and campaign conversion rates rather than assuming that riding patterns alone explain membership decisions.
 
-Campaign effectiveness should be evaluated through actual membership conversion rates.
+## Project Files
+
+- `Cyclistic_Analysis.ipynb` – Python analysis, visualisations, and methodology.
+- `cyclistic_dashboard.png` – Tableau dashboard preview.
+- `cyclistic_dashboard_data.csv` – Dashboard data export.
+- `README.md` – Project overview and documentation.
+
+## Limitations
+
+The analysis describes observed trip behaviour. It does not establish why a rider chooses a casual ride or annual membership, and it does not prove that a particular marketing campaign will increase conversions. Recommendations should be tested and evaluated using actual membership sign-up data.
 
 ## Project Status
-Completed – SQL Analysis, Python Analysis, Tableau Dashboard, and GitHub Documentation.
+
+**Completed:** BigQuery/SQL analysis, Python analysis, Tableau Public dashboard, and GitHub documentation.
