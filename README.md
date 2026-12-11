@@ -7,9 +7,11 @@ This project analyzes Cyclistic bike-share trips to understand how **casual ride
 **Analysis period:** October 2025 – September 2026  
 **Records analyzed:** 6,166,346
 
-## Interactive Dashboard
+## Project Links
 
-[**View the Cyclistic Tableau Public Dashboard**](https://public.tableau.com/app/profile/adil.loan/viz/CyclisticBike-ShareAnalysis_17968353380250/CyclisticOverview)
+- [**View the Interactive Tableau Public Dashboard**](https://public.tableau.com/app/profile/adil.loan/viz/CyclisticBike-ShareAnalysis_17968353380250/CyclisticOverview)
+- [**Explore the Kaggle Notebook**](https://www.kaggle.com/code/adilloan/cyclistic-bike-share-analysis-python-tableau)
+- [**View the GitHub Repository**](https://github.com/adilloan/cyclistic-bike-share-analysis)
 
 ![Cyclistic Dashboard](cyclistic_dashboard.png)
 
@@ -89,4 +91,4 @@ The analysis describes observed trip behaviour. It does not establish why a ride
 
 ## Project Status
 
-**Completed:** BigQuery/SQL analysis, Python analysis, Tableau Public dashboard, and GitHub documentation.
+**Completed:** BigQuery/SQL analysis, Python analysis, Tableau Public dashboard, Kaggle publication, and GitHub documentation.
