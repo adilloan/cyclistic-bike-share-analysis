@@ -50,6 +50,22 @@ The analysis uses a cleaned and combined trip dataset covering October 2025 thro
 - The Python notebook uses chunked CSV processing to avoid loading the entire dataset into memory.
 - Records with missing station information were retained because they still contained useful ride information.
 
+## Data Source & License
+
+This project was completed as part of the Google Data Analytics Professional Certificate's Cyclistic case study.
+
+The analysis uses real-world Divvy bike-share trip data.
+
+- **Original Data Source:** https://divvybikes.com/system-data
+- **Data License:** https://divvybikes.com/data-license-agreement
+
+The original data was cleaned, combined, and analysed using Python.
+
+The cleaned CSV is not included in this repository. Anyone wishing to reproduce the analysis must obtain the original data directly from Divvy and prepare it according to the applicable license.
+
+**Note:** Cyclistic is a fictional company used in the case study; Divvy is the real-world bike-share data source.
+
+
 ### Running the notebook
 
 Open `Cyclistic_Analysis.ipynb` in Jupyter Notebook or JupyterLab.
