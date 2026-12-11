@@ -109,14 +109,6 @@ The notebook requires the prepared CSV to run the full analysis. The data file i
 - `cyclistic_dashboard_data.csv` – Dashboard data export.
 - `README.md` – Project overview and documentation.
 
-## Other Portfolio Project
-
-### Superstore Sales Analysis
-
-A retail sales analysis project using SQL and Google Sheets to explore sales performance and generate business insights.
-
-- [**Superstore Kaggle Notebook**](https://www.kaggle.com/code/adilloan/superstore-sales-analysis-sql-business-insight)
-- [**Superstore GitHub Repository**](https://github.com/adilloan/Retail-Sales-Analysis-BigQuery-Sheets)
 
 ## Limitations
 
