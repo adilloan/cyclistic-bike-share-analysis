@@ -85,6 +85,15 @@ The raw cleaned CSV is not included in this repository because of its large file
 - `cyclistic_dashboard_data.csv` – Dashboard data export.
 - `README.md` – Project overview and documentation.
 
+## Other Portfolio Project
+
+### Superstore Sales Analysis
+
+A retail sales analysis project using SQL and Google Sheets to explore sales performance and generate business insights.
+
+- [**Explore the Superstore Kaggle Notebook**](https://www.kaggle.com/code/adilloan/superstore-sales-analysis-sql-business-insight)
+- [**View the Superstore GitHub Repository**](https://github.com/adilloan/Retail-Sales-Analysis-BigQuery-Sheets)
+
 ## Limitations
 
 The analysis describes observed trip behaviour. It does not establish why a rider chooses a casual ride or annual membership, and it does not prove that a particular marketing campaign will increase conversions. Recommendations should be tested and evaluated using actual membership sign-up data.
