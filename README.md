@@ -46,10 +46,11 @@ The analysis uses a cleaned and combined trip dataset covering October 2025 thro
 - **Fields:** Trip identifiers, bike type, start/end timestamps, station details, geographic coordinates, and rider category.
 - The original data cleaning and filtering were performed in Google BigQuery before exporting the cleaned CSV for Python analysis.
 - The Python notebook uses chunked CSV processing to avoid loading the entire dataset into memory.
+- Records with missing station information were retained because they still contained useful ride information.
 
 ### Running the notebook
 
-Open `Cyclistic_Analysis.ipynb` in Jupyter Notebook or Kaggle.
+Open `Cyclistic_Analysis.ipynb` in Jupyter Notebook or JupyterLab.
 
 The notebook expects the cleaned CSV named:
 
@@ -61,19 +62,18 @@ The raw cleaned CSV is not included in this repository because of its large file
 
 ## Key Findings
 
-1. Casual riders account for **35.43%** of total rides.
-2. Member riders account for **64.57%** of total rides.
-3. Casual rides average **17.56 minutes**, compared with **11.92 minutes** for members.
-4. Casual riders show stronger weekend usage patterns.
-5. Casual riding activity peaks in July, while member activity peaks in August.
-6. Electric bikes account for **75.08%** of casual rides.
+1. **Rider distribution:** Casual riders account for **35.43%** of rides (2,184,772), while members account for **64.57%** (3,981,574).
+2. **Ride duration:** Casual rides average **17.56 minutes**, compared with **11.92 minutes** for members. Casual rides are approximately **47% longer** on average.
+3. **Weekend behaviour:** Casual riders show a stronger weekend usage pattern. Their average ride duration increases from **16.08 minutes on weekdays** to **20.03 minutes on weekends**.
+4. **Seasonality:** Casual ride volume peaks in **July 2026**, while member ride volume peaks in **August 2026**. Both groups have lower activity during winter.
+5. **Bike preference:** Electric bikes account for **75.08%** of casual rides, compared with **24.92%** for classic bikes.
 
 ## Business Recommendations
 
 1. **Test weekend-focused campaigns:** Reach casual riders when weekend usage is relatively strong.
-2. **Use seasonal timing:** Test membership promotions ahead of periods when casual riding activity increases.
-3. **Communicate membership value:** Explain how annual membership may benefit people who ride frequently.
-4. **Tailor bike-related messaging:** Use observed bike-type preferences to make campaign messaging more relevant.
+2. **Use seasonal timing:** Test membership promotions ahead of the spring and summer periods when riding activity increases.
+3. **Communicate membership value:** Explain how annual membership may benefit people who ride frequently, using clear comparisons of membership plans and pricing.
+4. **Tailor bike-related messaging:** Highlight electric-bike availability and benefits in campaigns aimed at casual riders.
 5. **Measure actual conversion:** Track sign-ups and campaign conversion rates rather than assuming that riding patterns alone explain membership decisions.
 
 ## Project Files
